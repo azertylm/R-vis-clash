@@ -640,7 +640,7 @@ export const AlphabetteDoubleBar: React.FC<AlphabetteHeaderProps> = ({
               </div>
             )}
 
-            {/* 3. Modale Abonnement (7 mai : 15 € / an ou 40 € / an) */}
+            {/* 3. Modale Abonnement (7 mai : 15 € / an par application) */}
             {activeModal === 'SUBSCRIPTION' && (
               <div>
                 <div className="flex items-center justify-between mb-[12px]">
@@ -667,10 +667,6 @@ export const AlphabetteDoubleBar: React.FC<AlphabetteHeaderProps> = ({
                     <li className="flex items-center justify-between font-semibold">
                       <span>Formule 1 Application</span>
                       <span className="font-mono font-bold text-[15px]">15 € / an</span>
-                    </li>
-                    <li className="flex items-center justify-between font-semibold text-amber-600 dark:text-amber-400">
-                      <span>Pass Intégral (Toutes les applis)</span>
-                      <span className="font-mono font-bold text-[15px]">40 € / an</span>
                     </li>
                   </ul>
                 </div>
