@@ -100,6 +100,14 @@ export default function App() {
 
   // Active Match State
   const [view, setView] = useState<AppView>('LOBBY');
+
+  // Bouton « retour à l'accueil » de la barre officielle Alphabette
+  useEffect(() => {
+    const barre = (window as unknown as { alphabetteBarre?: { retour?: (fn: (() => void) | null) => void } }).alphabetteBarre;
+    barre?.retour?.(view !== 'LOBBY' ? () => setView('LOBBY') : null);
+    return () => barre?.retour?.(null);
+  }, [view]);
+
   const [matchKey, setMatchKey] = useState(0);
   const [overridePracticeDeck, setOverridePracticeDeck] = useState<Deck | null>(null);
   const [finalP1, setFinalP1] = useState<PlayerMatchState | null>(null);
