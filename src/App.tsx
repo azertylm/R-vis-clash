@@ -4,7 +4,7 @@
  */
 
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import { AlphabetteDoubleBar } from './components/AlphabetteDoubleBar';
+
 import { LobbyView } from './components/LobbyView';
 import { DuelArenaView } from './components/DuelArenaView';
 import { SummaryView } from './components/SummaryView';
@@ -242,17 +242,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 dark:bg-[#0b1220] dark:text-slate-100 transition-colors">
-      {/* DOUBLE BARRE ALPHABETTE (STYLE INFO PERSO) - px fixes */}
-      <AlphabetteDoubleBar
-        isBigMode={isBigMode}
-        onToggleBigMode={() => setIsBigMode((b) => !b)}
-        isDarkMode={isDarkMode}
-        onToggleDarkMode={() => setIsDarkMode((d) => !d)}
-        isSpeaking={isSpeaking}
-        onToggleSpeech={handleToggleSpeech}
-        onResetHome={handleResetHome}
-        showBackButton={view !== 'LOBBY'}
-      />
+
 
       {/* CONTENU PRINCIPAL DE L'APPLICATION (Échelle isolée pour le mode BIG) */}
       <main
